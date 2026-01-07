@@ -1,0 +1,14 @@
+.cards-container{
+  width: 100vw;
+  min-height: 400px;
+  background-color: aqua;
+  display: flex;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.card{
+  width: 14rem;
+  height: 14rem;
+  border: 1px solid black;
+}
